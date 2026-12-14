@@ -25,7 +25,7 @@ public class TP1P5 {
 
     public static void main(String[] args) {
         Scanner keyboard = new Scanner(System.in);
-        Ecuacion ecu = new Ecuacion();
+        Ecuacion ecu = new Ecuacion(); 
 
         System.out.println("Ingrese los valores para la ecuacion de segundo grado");
         ecu.setA(ingresarValor('a', keyboard));
