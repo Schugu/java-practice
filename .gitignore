@@ -1,0 +1,19 @@
+# NetBeans / Ant (Java projects)
+**/nbproject/private/
+**/build/
+**/dist/
+**/nbbuild/
+
+# Compiled class files
+*.class
+
+# Logs
+*.log
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.iml
