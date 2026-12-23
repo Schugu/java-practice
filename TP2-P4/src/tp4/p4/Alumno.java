@@ -1,13 +1,6 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
+
 package tp4.p4;
 
-/**
- *
- * @author Fernando
- */
 public class Alumno {
 
     private String lu;
@@ -50,5 +43,5 @@ public class Alumno {
         System.out.printf("LU: %s - Notas: %.2f - %.2f %n", this.lu, this.nota1, this.nota2);
         System.out.printf("Promedio: %.2f - %s %n", promedio(), leyendaAprueba());
     }
-
+    
 }
